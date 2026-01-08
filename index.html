@@ -3,353 +3,623 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netflix - Watch TV Shows Online, Watch Movies Online</title>
-    <link href="https://fonts.googleapis.com/css2?family=Netflix+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>Telegram – a new era of messaging</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 </head>
-<body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #000; color: #fff; min-height: 100vh;">
+<body style="margin: 0; padding: 0; font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif; background-color: #ffffff; color: #000; min-height: 100vh;">
 
-    <!-- Background Wrapper -->
-    <div id="home-page" style="position: relative; min-height: 100vh; background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.9) 100%), url('https://assets.nflxext.com/ffe/siteui/vlv3/93da5c27-be66-427c-8b72-5cb39d275279/94eb5ad7-10d8-4571-9c0d-9415c1e4498c/IN-en-20240805-POP_SIGNUP_TWO_WEEKS-perspective_WEB_0415c5b5-324e-4a89-8f68-d8f5c2c4098e_large.jpg') center center / cover no-repeat;">
+    <!-- Navigation Bar -->
+    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 15px 50px; background: #fff; position: fixed; top: 0; left: 0; right: 0; z-index: 100; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+        <!-- Telegram Logo -->
+        <div style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+            <svg viewBox="0 0 240 240" style="width: 40px; height: 40px;">
+                <defs>
+                    <linearGradient id="gradient" x1="50%" y1="0%" x2="50%" y2="100%">
+                        <stop offset="0%" style="stop-color:#37aee2"/>
+                        <stop offset="100%" style="stop-color:#1e96c8"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="120" cy="120" r="120" fill="url(#gradient)"/>
+                <path d="M98 175c-3.888 0-3.227-1.468-4.568-5.17L82 132.207 170 80" fill="#c8daea"/>
+                <path d="M98 175c3 0 4.325-1.372 6-3l16-15.558-19.958-12.035" fill="#a9c9dd"/>
+                <path d="M100.04 144.41l48.36 35.729c5.519 3.045 9.501 1.468 10.876-5.123l19.685-92.763c2.015-8.08-3.08-11.746-8.36-9.349l-115.59 44.571c-7.89 3.165-7.843 7.567-1.438 9.528l29.663 9.259 68.673-43.325c3.242-1.966 6.218-.91 3.776 1.258" fill="#f6fbfe"/>
+            </svg>
+            <span style="font-size: 24px; font-weight: 700; color: #000;">Telegram</span>
+        </div>
         
-        <!-- Navigation Bar -->
-        <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; position: relative; z-index: 10;">
-            <!-- Netflix Logo -->
-            <div style="cursor: pointer;">
-                <svg viewBox="0 0 111 30" style="width: 150px; height: 40px; fill: #E50914;">
-                    <path d="M105.062 14.28L111 30c-1.75-.25-3.499-.563-5.28-.845l-3.345-8.686-3.437 7.969c-1.687-.282-3.344-.376-5.031-.595l6.031-13.75L94.468 0h5.063l3.062 7.874L105.875 0h5.124l-5.937 14.28zM90.47 0h-4.594v27.25c1.5.094 3.062.156 4.594.343V0zm-8.563 26.937c-4.187-.281-8.375-.53-12.656-.625V0h4.687v21.875c2.688.062 5.375.28 7.969.405v4.657zM64.25 10.657v4.687h-6.406V26H53.22V0h13.125v4.687h-8.5v5.97h6.406zm-18.906-5.97V26.25c-1.563 0-3.156 0-4.688.062V4.687h-4.844V0h14.406v4.687h-4.874zM30.75 15.593c-2.062 0-4.5 0-6.25.095v6.968c2.75-.188 5.5-.406 8.281-.5v4.5l-12.968 1.032V0H32.78v4.687H24.5V11c1.813 0 4.594-.094 6.25-.094v4.688zM4.78 12.968v16.375C3.094 29.531 1.593 29.75 0 30V0h4.469l6.093 17.032V0h4.688v28.062c-1.656.282-3.344.376-5.125.625L4.78 12.968z"></path>
+        <!-- Navigation Links -->
+        <div style="display: flex; align-items: center; gap: 30px;">
+            <a href="#" style="color: #000; text-decoration: none; font-size: 16px; font-weight: 500;">Home</a>
+            <a href="#" style="color: #707579; text-decoration: none; font-size: 16px;">FAQ</a>
+            <a href="#" style="color: #707579; text-decoration: none; font-size: 16px;">Apps</a>
+            <a href="#" style="color: #707579; text-decoration: none; font-size: 16px;">API</a>
+            <a href="#" style="color: #707579; text-decoration: none; font-size: 16px;">Protocol</a>
+            <button onclick="showLogin()" style="background-color: #0088cc; color: #fff; border: none; padding: 10px 24px; border-radius: 20px; font-size: 15px; font-weight: 500; cursor: pointer; transition: background-color 0.3s;">Log In</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section style="padding: 150px 50px 80px; display: flex; align-items: center; justify-content: center; max-width: 1200px; margin: 0 auto; min-height: 80vh;">
+        <div style="flex: 1; max-width: 550px;">
+            <h1 style="font-size: 56px; font-weight: 700; margin-bottom: 24px; line-height: 1.2; color: #000;">
+                Telegram
+            </h1>
+            <p style="font-size: 32px; color: #000; margin-bottom: 16px; font-weight: 300;">
+                A new era of messaging
+            </p>
+            <p style="font-size: 18px; color: #707579; margin-bottom: 40px; line-height: 1.6;">
+                Fast. Secure. Powerful. Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.
+            </p>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <button onclick="showSignup()" style="background-color: #0088cc; color: #fff; border: none; padding: 16px 32px; border-radius: 12px; font-size: 17px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: all 0.3s;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    Get Telegram
+                </button>
+                <button onclick="showLogin()" style="background-color: #f0f0f0; color: #000; border: none; padding: 16px 32px; border-radius: 12px; font-size: 17px; font-weight: 500; cursor: pointer; transition: all 0.3s;">
+                    Log In with QR Code
+                </button>
+            </div>
+        </div>
+        <div style="flex: 1; text-align: center;">
+            <img src="https://telegram.org/img/t_logo.png" alt="Telegram" style="width: 100%; max-width: 400px; filter: drop-shadow(0 20px 40px rgba(0,136,204,0.3));">
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section style="background: linear-gradient(135deg, #0088cc 0%, #0077b5 100%); padding: 60px 50px; color: #fff;">
+        <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; text-align: center;">
+            <div>
+                <div style="font-size: 48px; font-weight: 700;">800M+</div>
+                <div style="font-size: 16px; opacity: 0.9;">Monthly Active Users</div>
+            </div>
+            <div>
+                <div style="font-size: 48px; font-weight: 700;">100B+</div>
+                <div style="font-size: 16px; opacity: 0.9;">Messages Daily</div>
+            </div>
+            <div>
+                <div style="font-size: 48px; font-weight: 700;">15B+</div>
+                <div style="font-size: 16px; opacity: 0.9;">API Calls Daily</div>
+            </div>
+            <div>
+                <div style="font-size: 48px; font-weight: 700;">5</div>
+                <div style="font-size: 16px; opacity: 0.9;">Data Centers Worldwide</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 1 -->
+    <section style="padding: 100px 50px; max-width: 1200px; margin: 0 auto;">
+        <div style="display: flex; align-items: center; gap: 80px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #0088cc, #00a2e8); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                </div>
+                <h2 style="font-size: 36px; margin-bottom: 16px; color: #000;">Private</h2>
+                <p style="font-size: 18px; color: #707579; line-height: 1.7;">
+                    Telegram messages are heavily encrypted and can self-destruct. Secret chats use end-to-end encryption, so we have no way of deciphering them.
+                </p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <div style="background: #f7f7f7; padding: 40px; border-radius: 24px;">
+                    <svg width="200" height="200" viewBox="0 0 200 200">
+                        <circle cx="100" cy="100" r="80" fill="#0088cc" opacity="0.1"/>
+                        <circle cx="100" cy="100" r="50" fill="#0088cc" opacity="0.2"/>
+                        <path d="M100 60 L100 100 L130 115" stroke="#0088cc" stroke-width="6" fill="none" stroke-linecap="round"/>
+                        <circle cx="100" cy="100" r="8" fill="#0088cc"/>
+                    </svg>
+                    <p style="color: #707579; margin-top: 20px;">Self-destructing messages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 2 -->
+    <section style="padding: 100px 50px; background: #f7f7f7;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 80px; flex-wrap: wrap-reverse;">
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <div style="background: #fff; padding: 40px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.05);">
+                    <svg width="200" height="200" viewBox="0 0 200 200">
+                        <path d="M40 100 L80 100 L100 60 L120 140 L140 100 L160 100" stroke="#0088cc" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="100" cy="100" r="70" stroke="#0088cc" stroke-width="2" fill="none" opacity="0.3"/>
+                    </svg>
+                    <p style="color: #707579; margin-top: 20px;">Blazing fast delivery</p>
+                </div>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #0088cc, #00a2e8); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                </div>
+                <h2 style="font-size: 36px; margin-bottom: 16px; color: #000;">Fast</h2>
+                <p style="font-size: 18px; color: #707579; line-height: 1.7;">
+                    Telegram is the fastest messaging app on the market, connecting people via a unique, distributed network of data centers around the globe.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 3 -->
+    <section style="padding: 100px 50px; max-width: 1200px; margin: 0 auto;">
+        <div style="display: flex; align-items: center; gap: 80px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #0088cc, #00a2e8); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="2" y1="12" x2="22" y2="12"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                </div>
+                <h2 style="font-size: 36px; margin-bottom: 16px; color: #000;">Synced</h2>
+                <p style="font-size: 18px; color: #707579; line-height: 1.7;">
+                    Telegram lets you access your chats from multiple devices. You can start typing on your phone and finish the message from your tablet or laptop.
+                </p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <div style="display: flex; justify-content: center; gap: 20px;">
+                    <div style="background: #f7f7f7; padding: 30px; border-radius: 20px;">
+                        <svg width="60" height="100" viewBox="0 0 60 100">
+                            <rect x="5" y="5" width="50" height="90" rx="10" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <circle cx="30" cy="85" r="5" fill="#ddd"/>
+                        </svg>
+                    </div>
+                    <div style="background: #f7f7f7; padding: 30px; border-radius: 20px;">
+                        <svg width="120" height="80" viewBox="0 0 120 80">
+                            <rect x="5" y="5" width="110" height="70" rx="5" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <rect x="10" y="60" width="100" height="10" fill="#ddd"/>
+                        </svg>
+                    </div>
+                    <div style="background: #f7f7f7; padding: 30px; border-radius: 20px;">
+                        <svg width="80" height="100" viewBox="0 0 80 100">
+                            <rect x="5" y="5" width="70" height="90" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <circle cx="40" cy="85" r="4" fill="#ddd"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 4 -->
+    <section style="padding: 100px 50px; background: #f7f7f7;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 80px; flex-wrap: wrap-reverse;">
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <div style="background: #fff; padding: 40px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.05);">
+                    <svg width="200" height="200" viewBox="0 0 200 200">
+                        <circle cx="100" cy="70" r="40" fill="#0088cc" opacity="0.2"/>
+                        <circle cx="60" cy="130" r="30" fill="#0088cc" opacity="0.3"/>
+                        <circle cx="140" cy="130" r="30" fill="#0088cc" opacity="0.3"/>
+                        <text x="100" y="80" text-anchor="middle" fill="#0088cc" font-size="24">👤</text>
+                        <text x="60" y="140" text-anchor="middle" fill="#0088cc" font-size="20">👤</text>
+                        <text x="140" y="140" text-anchor="middle" fill="#0088cc" font-size="20">👤</text>
+                        <line x1="85" y1="100" x2="70" y2="110" stroke="#0088cc" stroke-width="2"/>
+                        <line x1="115" y1="100" x2="130" y2="110" stroke="#0088cc" stroke-width="2"/>
+                    </svg>
+                    <p style="color: #707579; margin-top: 20px;">Groups up to 200,000 members</p>
+                </div>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #0088cc, #00a2e8); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <h2 style="font-size: 36px; margin-bottom: 16px; color: #000;">Powerful</h2>
+                <p style="font-size: 18px; color: #707579; line-height: 1.7;">
+                    Telegram has no limits on the size of your media and chats. Groups can hold up to 200,000 members, and you can share files up to 2 GB each.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section style="padding: 100px 50px; max-width: 1200px; margin: 0 auto;">
+        <h2 style="text-align: center; font-size: 42px; margin-bottom: 60px; color: #000;">Why Telegram?</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            <div style="text-align: center; padding: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #54a3ff, #0088cc); border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 36px;">🔒</span>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 12px; color: #000;">End-to-End Encryption</h3>
+                <p style="color: #707579; line-height: 1.6;">Secret chats are device-specific and aren't part of the Telegram cloud.</p>
+            </div>
+            <div style="text-align: center; padding: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #54a3ff, #0088cc); border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 36px;">📁</span>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 12px; color: #000;">2GB File Sharing</h3>
+                <p style="color: #707579; line-height: 1.6;">Send any type of file without compression, up to 2GB each.</p>
+            </div>
+            <div style="text-align: center; padding: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #54a3ff, #0088cc); border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 36px;">🤖</span>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 12px; color: #000;">Bots Platform</h3>
+                <p style="color: #707579; line-height: 1.6;">Create powerful bots for any purpose with our Bot API.</p>
+            </div>
+            <div style="text-align: center; padding: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #54a3ff, #0088cc); border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 36px;">📢</span>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 12px; color: #000;">Channels</h3>
+                <p style="color: #707579; line-height: 1.6;">Broadcast to unlimited audiences with channels.</p>
+            </div>
+            <div style="text-align: center; padding: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #54a3ff, #0088cc); border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 36px;">🎨</span>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 12px; color: #000;">Custom Themes</h3>
+                <p style="color: #707579; line-height: 1.6;">Change colors, backgrounds, and more with custom themes.</p>
+            </div>
+            <div style="text-align: center; padding: 30px;">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #54a3ff, #0088cc); border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 36px;">💬</span>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 12px; color: #000;">Voice & Video Calls</h3>
+                <p style="color: #707579; line-height: 1.6;">Crystal clear voice and video calls with end-to-end encryption.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section style="padding: 100px 50px; background: linear-gradient(135deg, #0088cc 0%, #0077b5 100%); text-align: center; color: #fff;">
+        <h2 style="font-size: 42px; margin-bottom: 20px;">Get Telegram for Any Platform</h2>
+        <p style="font-size: 18px; margin-bottom: 40px; opacity: 0.9;">Available for all major platforms. Fast, secure, and free.</p>
+        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+            <button style="background: #fff; color: #0088cc; border: none; padding: 16px 32px; border-radius: 12px; font-size: 16px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#0088cc">
+                    <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/>
                 </svg>
-            </div>
-            
-            <!-- Language & Sign In -->
-            <div style="display: flex; align-items: center; gap: 20px;">
-                <select style="background: rgba(0,0,0,0.4); color: #fff; border: 1px solid #333; padding: 8px 35px 8px 15px; border-radius: 4px; cursor: pointer; font-size: 14px;">
-                    <option>English</option>
-                    <option>हिन्दी</option>
-                </select>
-                <button onclick="showLogin()" style="background-color: #E50914; color: #fff; border: none; padding: 8px 20px; border-radius: 4px; font-size: 16px; font-weight: 500; cursor: pointer; transition: background-color 0.3s;">Sign In</button>
-            </div>
-        </nav>
+                iPhone / iPad
+            </button>
+            <button style="background: #fff; color: #0088cc; border: none; padding: 16px 32px; border-radius: 12px; font-size: 16px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#0088cc">
+                    <path d="M17.523 2.047a.5.5 0 0 0-.27.086L12 5.28 6.747 2.133a.5.5 0 0 0-.694.668l4.47 9.404-4.47 9.404a.5.5 0 0 0 .694.668L12 19.13l5.253 3.147a.5.5 0 0 0 .694-.668l-4.47-9.404 4.47-9.404a.5.5 0 0 0-.424-.754z"/>
+                </svg>
+                Android
+            </button>
+            <button style="background: #fff; color: #0088cc; border: none; padding: 16px 32px; border-radius: 12px; font-size: 16px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#0088cc">
+                    <rect x="2" y="4" width="20" height="14" rx="2"/>
+                    <line x1="2" y1="20" x2="22" y2="20"/>
+                </svg>
+                Desktop
+            </button>
+            <button style="background: #fff; color: #0088cc; border: none; padding: 16px 32px; border-radius: 12px; font-size: 16px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#0088cc">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"/>
+                </svg>
+                Web Browser
+            </button>
+        </div>
+    </section>
 
-        <!-- Hero Section -->
-        <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 100px 20px; max-width: 950px; margin: 0 auto;">
-            <h1 style="font-size: 48px; font-weight: 700; margin-bottom: 20px; line-height: 1.2;">Unlimited movies, TV shows, and more</h1>
-            <p style="font-size: 24px; margin-bottom: 10px;">Watch anywhere. Cancel anytime.</p>
-            <p style="font-size: 20px; margin-bottom: 25px;">Ready to watch? Enter your email to create or restart your membership.</p>
-            
-            <!-- Email Signup Form -->
-            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; max-width: 650px;">
-                <input type="email" placeholder="Email address" style="flex: 1; min-width: 280px; padding: 20px 15px; font-size: 16px; border: 1px solid #333; border-radius: 4px; background: rgba(22,22,22,0.7); color: #fff; outline: none;">
-                <button onclick="showSignup()" style="background-color: #E50914; color: #fff; border: none; padding: 15px 30px; border-radius: 4px; font-size: 24px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: background-color 0.3s;">
-                    Get Started
-                    <span style="font-size: 20px;">›</span>
-                </button>
+    <!-- Footer -->
+    <footer style="padding: 60px 50px; background: #f7f7f7;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 40px; margin-bottom: 40px;">
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 20px; color: #000;">Telegram</h4>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">About</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Blog</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Apps</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Platform</a>
+                </div>
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 20px; color: #000;">Features</h4>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Privacy</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Channels</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Bots</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Groups</a>
+                </div>
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 20px; color: #000;">Resources</h4>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">FAQ</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">API</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Protocol</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Schema</a>
+                </div>
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 20px; color: #000;">Follow Us</h4>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Twitter</a>
+                    <a href="#" style="display: block; color: #707579; text-decoration: none; margin-bottom: 12px; font-size: 14px;">Telegram Channel</a>
+                </div>
+            </div>
+            <div style="border-top: 1px solid #ddd; padding-top: 20px; text-align: center;">
+                <p style="color: #707579; font-size: 14px;">Telegram Clone — For educational purposes only</p>
             </div>
         </div>
-
-        <!-- Divider -->
-        <div style="height: 8px; background-color: #232323;"></div>
-
-        <!-- Feature Section 1 -->
-        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap;">
-            <div style="flex: 1; min-width: 300px; padding: 20px;">
-                <h2 style="font-size: 48px; margin-bottom: 20px;">Enjoy on your TV</h2>
-                <p style="font-size: 24px; color: #fff;">Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
-            </div>
-            <div style="flex: 1; min-width: 300px; text-align: center;">
-                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="TV" style="width: 100%; max-width: 500px;">
-            </div>
-        </div>
-
-        <!-- Divider -->
-        <div style="height: 8px; background-color: #232323;"></div>
-
-        <!-- Feature Section 2 -->
-        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap-reverse;">
-            <div style="flex: 1; min-width: 300px; text-align: center;">
-                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="Mobile" style="width: 100%; max-width: 400px;">
-            </div>
-            <div style="flex: 1; min-width: 300px; padding: 20px;">
-                <h2 style="font-size: 48px; margin-bottom: 20px;">Download your shows to watch offline</h2>
-                <p style="font-size: 24px; color: #fff;">Save your favorites easily and always have something to watch.</p>
-            </div>
-        </div>
-
-        <!-- Divider -->
-        <div style="height: 8px; background-color: #232323;"></div>
-
-        <!-- Feature Section 3 -->
-        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap;">
-            <div style="flex: 1; min-width: 300px; padding: 20px;">
-                <h2 style="font-size: 48px; margin-bottom: 20px;">Watch everywhere</h2>
-                <p style="font-size: 24px; color: #fff;">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
-            </div>
-            <div style="flex: 1; min-width: 300px; text-align: center;">
-                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/device-pile.png" alt="Devices" style="width: 100%; max-width: 500px;">
-            </div>
-        </div>
-
-        <!-- Divider -->
-        <div style="height: 8px; background-color: #232323;"></div>
-
-        <!-- Feature Section 4 -->
-        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap-reverse;">
-            <div style="flex: 1; min-width: 300px; text-align: center;">
-                <img src="https://occ-0-2042-2186.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABdFTpLmANuJpYneLq8L5m7CunMCi8e8Nl4y7xaPVWzG3IeoDoq17egTQAthApKg_4sdRWdwuR8KadWu1frjL3JQImpwq.png?r=fcd" alt="Kids" style="width: 100%; max-width: 400px;">
-            </div>
-            <div style="flex: 1; min-width: 300px; padding: 20px;">
-                <h2 style="font-size: 48px; margin-bottom: 20px;">Create profiles for kids</h2>
-                <p style="font-size: 24px; color: #fff;">Send kids on adventures with their favorite characters in a space made just for them—free with your membership.</p>
-            </div>
-        </div>
-
-        <!-- Divider -->
-        <div style="height: 8px; background-color: #232323;"></div>
-
-        <!-- FAQ Section -->
-        <div style="padding: 50px 20px; max-width: 900px; margin: 0 auto;">
-            <h2 style="text-align: center; font-size: 48px; margin-bottom: 30px;">Frequently Asked Questions</h2>
-            
-            <!-- FAQ Items -->
-            <div style="margin-bottom: 8px;">
-                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-                    What is Netflix?
-                    <span style="font-size: 40px; font-weight: 300;">+</span>
-                </button>
-                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
-                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.</p>
-                </div>
-            </div>
-
-            <div style="margin-bottom: 8px;">
-                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-                    How much does Netflix cost?
-                    <span style="font-size: 40px; font-weight: 300;">+</span>
-                </button>
-                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
-                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month.</p>
-                </div>
-            </div>
-
-            <div style="margin-bottom: 8px;">
-                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-                    Where can I watch?
-                    <span style="font-size: 40px; font-weight: 300;">+</span>
-                </button>
-                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
-                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device.</p>
-                </div>
-            </div>
-
-            <div style="margin-bottom: 8px;">
-                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-                    How do I cancel?
-                    <span style="font-size: 40px; font-weight: 300;">+</span>
-                </button>
-                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
-                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
-                </div>
-            </div>
-
-            <div style="margin-bottom: 8px;">
-                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-                    What can I watch on Netflix?
-                    <span style="font-size: 40px; font-weight: 300;">+</span>
-                </button>
-                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
-                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
-                </div>
-            </div>
-
-            <!-- Email Signup Again -->
-            <div style="text-align: center; margin-top: 50px;">
-                <p style="font-size: 20px; margin-bottom: 25px;">Ready to watch? Enter your email to create or restart your membership.</p>
-                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-                    <input type="email" placeholder="Email address" style="flex: 1; min-width: 280px; max-width: 400px; padding: 20px 15px; font-size: 16px; border: 1px solid #333; border-radius: 4px; background: rgba(22,22,22,0.7); color: #fff; outline: none;">
-                    <button onclick="showSignup()" style="background-color: #E50914; color: #fff; border: none; padding: 15px 30px; border-radius: 4px; font-size: 24px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px;">
-                        Get Started
-                        <span style="font-size: 20px;">›</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Divider -->
-        <div style="height: 8px; background-color: #232323;"></div>
-
-        <!-- Footer -->
-        <footer style="padding: 50px; background-color: rgba(0,0,0,0.75);">
-            <div style="max-width: 1000px; margin: 0 auto; color: #737373;">
-                <p style="margin-bottom: 30px;">Questions? Call <a href="#" style="color: #737373;">1-800-NETFLIX</a></p>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-bottom: 30px;">
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">FAQ</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Help Center</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Account</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Media Center</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Investor Relations</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Jobs</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Ways to Watch</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Terms of Use</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Privacy</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Cookie Preferences</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Corporate Information</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Contact Us</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Speed Test</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Legal Notices</a>
-                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Only on Netflix</a>
-                </div>
-                <select style="background: transparent; color: #737373; border: 1px solid #333; padding: 10px 40px 10px 15px; border-radius: 4px; cursor: pointer; font-size: 14px; margin-bottom: 20px;">
-                    <option>English</option>
-                    <option>हिन्दी</option>
-                </select>
-                <p style="font-size: 14px;">Netflix Clone</p>
-            </div>
-        </footer>
-    </div>
+    </footer>
 
     <!-- Login Modal -->
     <div id="login-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center;">
-        <div style="background: #000; padding: 60px 68px; border-radius: 4px; max-width: 450px; width: 90%; position: relative; background: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,1));">
-            <button onclick="closeModals()" style="position: absolute; top: 20px; right: 25px; background: none; border: none; color: #fff; font-size: 30px; cursor: pointer;">×</button>
+        <div style="background: #fff; padding: 48px; border-radius: 16px; max-width: 400px; width: 90%; position: relative; box-shadow: 0 25px 50px rgba(0,0,0,0.25);">
+            <button onclick="closeModals()" style="position: absolute; top: 16px; right: 16px; background: none; border: none; color: #aaa; font-size: 28px; cursor: pointer; line-height: 1;">×</button>
             
-            <h1 style="font-size: 32px; margin-bottom: 28px; color: #fff;">Sign In</h1>
-            
-            <form>
-                <div style="margin-bottom: 16px;">
-                    <input type="email" placeholder="Email or phone number" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
-                </div>
-                <div style="margin-bottom: 16px; position: relative;">
-                    <input type="password" id="login-password" placeholder="Password" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
-                    <button type="button" onclick="togglePassword('login-password')" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #8c8c8c; cursor: pointer; font-size: 14px;">SHOW</button>
-                </div>
-                <button type="submit" style="width: 100%; padding: 16px; font-size: 16px; font-weight: 700; background: #E50914; color: #fff; border: none; border-radius: 4px; cursor: pointer; margin-bottom: 12px;">Sign In</button>
-                
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-                    <label style="display: flex; align-items: center; color: #b3b3b3; font-size: 13px; cursor: pointer;">
-                        <input type="checkbox" style="margin-right: 8px; width: 16px; height: 16px;"> Remember me
-                    </label>
-                    <a href="#" style="color: #b3b3b3; text-decoration: none; font-size: 13px;">Need help?</a>
-                </div>
-            </form>
-            
-            <div style="margin-top: 20px;">
-                <button style="display: flex; align-items: center; justify-content: center; width: 100%; padding: 12px; background: rgba(255,255,255,0.1); border: none; border-radius: 4px; color: #fff; font-size: 14px; cursor: pointer; gap: 10px; margin-bottom: 16px;">
-                    <img src="https://www.google.com/favicon.ico" alt="Google" style="width: 20px; height: 20px;">
-                    Sign in with Google
-                </button>
+            <!-- Telegram Logo -->
+            <div style="text-align: center; margin-bottom: 24px;">
+                <svg viewBox="0 0 240 240" style="width: 100px; height: 100px;">
+                    <defs>
+                        <linearGradient id="gradient2" x1="50%" y1="0%" x2="50%" y2="100%">
+                            <stop offset="0%" style="stop-color:#37aee2"/>
+                            <stop offset="100%" style="stop-color:#1e96c8"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="120" cy="120" r="120" fill="url(#gradient2)"/>
+                    <path d="M98 175c-3.888 0-3.227-1.468-4.568-5.17L82 132.207 170 80" fill="#c8daea"/>
+                    <path d="M98 175c3 0 4.325-1.372 6-3l16-15.558-19.958-12.035" fill="#a9c9dd"/>
+                    <path d="M100.04 144.41l48.36 35.729c5.519 3.045 9.501 1.468 10.876-5.123l19.685-92.763c2.015-8.08-3.08-11.746-8.36-9.349l-115.59 44.571c-7.89 3.165-7.843 7.567-1.438 9.528l29.663 9.259 68.673-43.325c3.242-1.966 6.218-.91 3.776 1.258" fill="#f6fbfe"/>
+                </svg>
             </div>
             
-            <p style="color: #737373; margin-top: 20px; font-size: 16px;">
-                New to Netflix? <a href="#" onclick="switchToSignup()" style="color: #fff; text-decoration: none;">Sign up now</a>.
-            </p>
+            <h2 style="text-align: center; font-size: 24px; margin-bottom: 8px; color: #000;">Sign in to Telegram</h2>
+            <p style="text-align: center; color: #707579; margin-bottom: 32px; font-size: 15px;">Please confirm your country code and enter your phone number.</p>
             
-            <p style="color: #8c8c8c; font-size: 13px; margin-top: 16px;">
-                This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#" style="color: #0071eb;">Learn more.</a>
-            </p>
+            <form>
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; color: #707579; font-size: 14px; margin-bottom: 8px;">Country</label>
+                    <select style="width: 100%; padding: 14px; font-size: 16px; border: 2px solid #e0e0e0; border-radius: 10px; background: #fff; cursor: pointer; outline: none; box-sizing: border-box;">
+                        <option value="+1">🇺🇸 United States (+1)</option>
+                        <option value="+44">🇬🇧 United Kingdom (+44)</option>
+                        <option value="+91">🇮🇳 India (+91)</option>
+                        <option value="+49">🇩🇪 Germany (+49)</option>
+                        <option value="+33">🇫🇷 France (+33)</option>
+                        <option value="+81">🇯🇵 Japan (+81)</option>
+                        <option value="+86">🇨🇳 China (+86)</option>
+                        <option value="+7">🇷🇺 Russia (+7)</option>
+                    </select>
+                </div>
+                
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; color: #707579; font-size: 14px; margin-bottom: 8px;">Phone Number</label>
+                    <input type="tel" placeholder="Your phone number" style="width: 100%; padding: 14px; font-size: 16px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none; box-sizing: border-box; transition: border-color 0.3s;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                </div>
+                
+                <div style="margin-bottom: 24px;">
+                    <label style="display: flex; align-items: center; cursor: pointer; color: #000; font-size: 14px;">
+                        <input type="checkbox" style="margin-right: 10px; width: 18px; height: 18px; accent-color: #0088cc;">
+                        Keep me signed in
+                    </label>
+                </div>
+                
+                <button type="submit" style="width: 100%; padding: 14px; font-size: 16px; font-weight: 500; background: #0088cc; color: #fff; border: none; border-radius: 10px; cursor: pointer; transition: background 0.3s;" onmouseover="this.style.background='#006da3'" onmouseout="this.style.background='#0088cc'">
+                    NEXT
+                </button>
+            </form>
+            
+            <div style="margin-top: 24px; text-align: center;">
+                <p style="color: #707579; font-size: 14px;">or</p>
+            </div>
+            
+            <button onclick="showQRLogin()" style="width: 100%; padding: 14px; font-size: 16px; font-weight: 500; background: #f0f0f0; color: #000; border: none; border-radius: 10px; cursor: pointer; margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 10px; transition: background 0.3s;" onmouseover="this.style.background='#e5e5e5'" onmouseout="this.style.background='#f0f0f0'">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7"/>
+                    <rect x="14" y="3" width="7" height="7"/>
+                    <rect x="3" y="14" width="7" height="7"/>
+                    <rect x="14" y="14" width="7" height="7"/>
+                </svg>
+                LOG IN BY QR CODE
+            </button>
+        </div>
+    </div>
+
+    <!-- QR Code Login Modal -->
+    <div id="qr-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center;">
+        <div style="background: #fff; padding: 48px; border-radius: 16px; max-width: 400px; width: 90%; position: relative; box-shadow: 0 25px 50px rgba(0,0,0,0.25);">
+            <button onclick="closeModals()" style="position: absolute; top: 16px; right: 16px; background: none; border: none; color: #aaa; font-size: 28px; cursor: pointer; line-height: 1;">×</button>
+            
+            <h2 style="text-align: center; font-size: 24px; margin-bottom: 16px; color: #000;">Log in to Telegram by QR Code</h2>
+            
+            <div style="text-align: center; margin: 32px 0;">
+                <div style="width: 200px; height: 200px; background: #f7f7f7; border-radius: 12px; margin: 0 auto; display: flex; align-items: center; justify-content: center; border: 2px solid #0088cc;">
+                    <!-- QR Code Placeholder -->
+                    <svg width="160" height="160" viewBox="0 0 160 160">
+                        <rect x="10" y="10" width="40" height="40" fill="#000"/>
+                        <rect x="110" y="10" width="40" height="40" fill="#000"/>
+                        <rect x="10" y="110" width="40" height="40" fill="#000"/>
+                        <rect x="20" y="20" width="20" height="20" fill="#fff"/>
+                        <rect x="120" y="20" width="20" height="20" fill="#fff"/>
+                        <rect x="20" y="120" width="20" height="20" fill="#fff"/>
+                        <rect x="25" y="25" width="10" height="10" fill="#000"/>
+                        <rect x="125" y="25" width="10" height="10" fill="#000"/>
+                        <rect x="25" y="125" width="10" height="10" fill="#000"/>
+                        <rect x="60" y="10" width="10" height="10" fill="#000"/>
+                        <rect x="80" y="10" width="10" height="10" fill="#000"/>
+                        <rect x="60" y="30" width="10" height="10" fill="#000"/>
+                        <rect x="70" y="40" width="10" height="10" fill="#000"/>
+                        <rect x="60" y="60" width="40" height="40" fill="#000"/>
+                        <rect x="70" y="70" width="20" height="20" fill="#fff"/>
+                        <rect x="75" y="75" width="10" height="10" fill="#000"/>
+                        <rect x="110" y="60" width="10" height="10" fill="#000"/>
+                        <rect x="130" y="70" width="10" height="10" fill="#000"/>
+                        <rect x="60" y="110" width="10" height="10" fill="#000"/>
+                        <rect x="80" y="120" width="10" height="10" fill="#000"/>
+                        <rect x="110" y="110" width="10" height="10" fill="#000"/>
+                        <rect x="130" y="130" width="10" height="10" fill="#000"/>
+                        <rect x="120" y="140" width="10" height="10" fill="#000"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <ol style="color: #707579; font-size: 15px; line-height: 1.8; padding-left: 20px;">
+                <li>Open Telegram on your phone</li>
+                <li>Go to <strong style="color: #000;">Settings</strong> → <strong style="color: #000;">Devices</strong> → <strong style="color: #000;">Link Desktop Device</strong></li>
+                <li>Point your phone at this screen to confirm login</li>
+            </ol>
+            
+            <button onclick="showLogin()" style="width: 100%; padding: 14px; font-size: 16px; font-weight: 500; background: #f0f0f0; color: #000; border: none; border-radius: 10px; cursor: pointer; margin-top: 24px; transition: background 0.3s;" onmouseover="this.style.background='#e5e5e5'" onmouseout="this.style.background='#f0f0f0'">
+                LOG IN BY PHONE NUMBER
+            </button>
         </div>
     </div>
 
     <!-- Signup Modal -->
     <div id="signup-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center; overflow-y: auto;">
-        <div style="background: #000; padding: 60px 68px; border-radius: 4px; max-width: 450px; width: 90%; position: relative; margin: 20px; background: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,1));">
-            <button onclick="closeModals()" style="position: absolute; top: 20px; right: 25px; background: none; border: none; color: #fff; font-size: 30px; cursor: pointer;">×</button>
+        <div style="background: #fff; padding: 48px; border-radius: 16px; max-width: 400px; width: 90%; position: relative; margin: 20px; box-shadow: 0 25px 50px rgba(0,0,0,0.25);">
+            <button onclick="closeModals()" style="position: absolute; top: 16px; right: 16px; background: none; border: none; color: #aaa; font-size: 28px; cursor: pointer; line-height: 1;">×</button>
             
-            <p style="color: #333; font-size: 13px; text-transform: uppercase; margin-bottom: 5px; color: #fff;">STEP <span style="font-weight: 700;">1</span> OF <span style="font-weight: 700;">3</span></p>
-            <h1 style="font-size: 32px; margin-bottom: 16px; color: #fff;">Create a password to start your membership</h1>
-            <p style="font-size: 18px; color: #fff; margin-bottom: 20px;">Just a few more steps and you're done! We hate paperwork, too.</p>
+            <!-- Telegram Logo -->
+            <div style="text-align: center; margin-bottom: 24px;">
+                <svg viewBox="0 0 240 240" style="width: 100px; height: 100px;">
+                    <defs>
+                        <linearGradient id="gradient3" x1="50%" y1="0%" x2="50%" y2="100%">
+                            <stop offset="0%" style="stop-color:#37aee2"/>
+                            <stop offset="100%" style="stop-color:#1e96c8"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="120" cy="120" r="120" fill="url(#gradient3)"/>
+                    <path d="M98 175c-3.888 0-3.227-1.468-4.568-5.17L82 132.207 170 80" fill="#c8daea"/>
+                    <path d="M98 175c3 0 4.325-1.372 6-3l16-15.558-19.958-12.035" fill="#a9c9dd"/>
+                    <path d="M100.04 144.41l48.36 35.729c5.519 3.045 9.501 1.468 10.876-5.123l19.685-92.763c2.015-8.08-3.08-11.746-8.36-9.349l-115.59 44.571c-7.89 3.165-7.843 7.567-1.438 9.528l29.663 9.259 68.673-43.325c3.242-1.966 6.218-.91 3.776 1.258" fill="#f6fbfe"/>
+                </svg>
+            </div>
+            
+            <h2 style="text-align: center; font-size: 24px; margin-bottom: 8px; color: #000;">Your Info</h2>
+            <p style="text-align: center; color: #707579; margin-bottom: 32px; font-size: 15px;">Enter your name and add a profile picture.</p>
             
             <form>
-                <div style="margin-bottom: 16px;">
-                    <input type="email" placeholder="Email" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
-                </div>
-                <div style="margin-bottom: 16px; position: relative;">
-                    <input type="password" id="signup-password" placeholder="Add a password" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
-                    <button type="button" onclick="togglePassword('signup-password')" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #8c8c8c; cursor: pointer; font-size: 14px;">SHOW</button>
-                </div>
-                
-                <div style="margin-bottom: 16px;">
-                    <label style="display: flex; align-items: flex-start; color: #fff; font-size: 16px; cursor: pointer; gap: 10px;">
-                        <input type="checkbox" style="margin-top: 5px; width: 20px; height: 20px; flex-shrink: 0;">
-                        <span>Please do not email me Netflix special offers.</span>
-                    </label>
+                <!-- Profile Picture Upload -->
+                <div style="text-align: center; margin-bottom: 24px;">
+                    <div style="width: 100px; height: 100px; background: linear-gradient(135deg, #0088cc, #00a2e8); border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <p style="color: #0088cc; font-size: 14px; margin-top: 10px; cursor: pointer;">Add Photo</p>
                 </div>
                 
-                <button type="submit" style="width: 100%; padding: 20px; font-size: 24px; font-weight: 500; background: #E50914; color: #fff; border: none; border-radius: 4px; cursor: pointer;">Next</button>
+                <div style="margin-bottom: 16px;">
+                    <label style="display: block; color: #707579; font-size: 14px; margin-bottom: 8px;">First Name (required)</label>
+                    <input type="text" placeholder="First Name" style="width: 100%; padding: 14px; font-size: 16px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none; box-sizing: border-box; transition: border-color 0.3s;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                </div>
+                
+                <div style="margin-bottom: 24px;">
+                    <label style="display: block; color: #707579; font-size: 14px; margin-bottom: 8px;">Last Name (optional)</label>
+                    <input type="text" placeholder="Last Name" style="width: 100%; padding: 14px; font-size: 16px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none; box-sizing: border-box; transition: border-color 0.3s;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                </div>
+                
+                <button type="submit" style="width: 100%; padding: 14px; font-size: 16px; font-weight: 500; background: #0088cc; color: #fff; border: none; border-radius: 10px; cursor: pointer; transition: background 0.3s;" onmouseover="this.style.background='#006da3'" onmouseout="this.style.background='#0088cc'">
+                    START MESSAGING
+                </button>
             </form>
             
-            <p style="color: #737373; margin-top: 20px; font-size: 16px;">
-                Already have an account? <a href="#" onclick="switchToLogin()" style="color: #fff; text-decoration: none;">Sign in</a>.
+            <p style="text-align: center; color: #707579; margin-top: 24px; font-size: 14px;">
+                Already have an account? <a href="#" onclick="switchToLogin()" style="color: #0088cc; text-decoration: none; font-weight: 500;">Log In</a>
             </p>
+        </div>
+    </div>
+
+    <!-- Verification Code Modal -->
+    <div id="verify-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center;">
+        <div style="background: #fff; padding: 48px; border-radius: 16px; max-width: 400px; width: 90%; position: relative; box-shadow: 0 25px 50px rgba(0,0,0,0.25);">
+            <button onclick="closeModals()" style="position: absolute; top: 16px; right: 16px; background: none; border: none; color: #aaa; font-size: 28px; cursor: pointer; line-height: 1;">×</button>
+            
+            <div style="text-align: center; margin-bottom: 24px;">
+                <div style="width: 100px; height: 100px; background: linear-gradient(135deg, #0088cc, #00a2e8); border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center;">
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <h2 style="text-align: center; font-size: 24px; margin-bottom: 8px; color: #000;">+1 234 567 8900</h2>
+            <p style="text-align: center; color: #707579; margin-bottom: 32px; font-size: 15px;">We've sent the code to the Telegram app on your other device.</p>
+            
+            <form>
+                <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 24px;">
+                    <input type="text" maxlength="1" style="width: 50px; height: 60px; text-align: center; font-size: 28px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                    <input type="text" maxlength="1" style="width: 50px; height: 60px; text-align: center; font-size: 28px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                    <input type="text" maxlength="1" style="width: 50px; height: 60px; text-align: center; font-size: 28px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                    <input type="text" maxlength="1" style="width: 50px; height: 60px; text-align: center; font-size: 28px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                    <input type="text" maxlength="1" style="width: 50px; height: 60px; text-align: center; font-size: 28px; border: 2px solid #e0e0e0; border-radius: 10px; outline: none;" onfocus="this.style.borderColor='#0088cc'" onblur="this.style.borderColor='#e0e0e0'">
+                </div>
+                
+                <p style="text-align: center; color: #0088cc; cursor: pointer; font-size: 14px;">Didn't receive the code?</p>
+            </form>
         </div>
     </div>
 
     <!-- JavaScript for Interactivity -->
     <script>
         function showLogin() {
+            closeModals();
             document.getElementById('login-modal').style.display = 'flex';
-            document.getElementById('signup-modal').style.display = 'none';
             document.body.style.overflow = 'hidden';
         }
 
         function showSignup() {
+            closeModals();
             document.getElementById('signup-modal').style.display = 'flex';
-            document.getElementById('login-modal').style.display = 'none';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function showQRLogin() {
+            closeModals();
+            document.getElementById('qr-modal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function showVerification() {
+            closeModals();
+            document.getElementById('verify-modal').style.display = 'flex';
             document.body.style.overflow = 'hidden';
         }
 
         function closeModals() {
             document.getElementById('login-modal').style.display = 'none';
             document.getElementById('signup-modal').style.display = 'none';
+            document.getElementById('qr-modal').style.display = 'none';
+            document.getElementById('verify-modal').style.display = 'none';
             document.body.style.overflow = 'auto';
         }
 
-        function switchToSignup() {
-            document.getElementById('login-modal').style.display = 'none';
-            document.getElementById('signup-modal').style.display = 'flex';
-        }
-
         function switchToLogin() {
-            document.getElementById('signup-modal').style.display = 'none';
-            document.getElementById('login-modal').style.display = 'flex';
-        }
-
-        function togglePassword(inputId) {
-            var input = document.getElementById(inputId);
-            var button = input.nextElementSibling;
-            if (input.type === 'password') {
-                input.type = 'text';
-                button.textContent = 'HIDE';
-            } else {
-                input.type = 'password';
-                button.textContent = 'SHOW';
-            }
-        }
-
-        function toggleFaq(button) {
-            var content = button.nextElementSibling;
-            var icon = button.querySelector('span');
-            
-            if (content.style.maxHeight === '0px' || content.style.maxHeight === '') {
-                content.style.maxHeight = '300px';
-                content.style.padding = '25px';
-                icon.textContent = '×';
-            } else {
-                content.style.maxHeight = '0px';
-                content.style.padding = '0 25px';
-                icon.textContent = '+';
-            }
+            closeModals();
+            showLogin();
         }
 
         // Close modal when clicking outside
-        document.getElementById('login-modal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeModals();
-            }
+        ['login-modal', 'signup-modal', 'qr-modal', 'verify-modal'].forEach(function(id) {
+            document.getElementById(id).addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeModals();
+                }
+            });
         });
 
-        document.getElementById('signup-modal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeModals();
-            }
+        // Auto-focus next input for verification code
+        document.querySelectorAll('#verify-modal input').forEach(function(input, index, inputs) {
+            input.addEventListener('input', function() {
+                if (this.value.length === 1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            input.addEventListener('keydown', function(e) {
+                if (e.key === 'Backspace' && this.value === '' && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+            });
         });
     </script>
 
