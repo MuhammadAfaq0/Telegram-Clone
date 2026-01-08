@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Watch TV Shows Online, Watch Movies Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Netflix+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #000; color: #fff; min-height: 100vh;">
+
+    <!-- Background Wrapper -->
+    <div id="home-page" style="position: relative; min-height: 100vh; background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.9) 100%), url('https://assets.nflxext.com/ffe/siteui/vlv3/93da5c27-be66-427c-8b72-5cb39d275279/94eb5ad7-10d8-4571-9c0d-9415c1e4498c/IN-en-20240805-POP_SIGNUP_TWO_WEEKS-perspective_WEB_0415c5b5-324e-4a89-8f68-d8f5c2c4098e_large.jpg') center center / cover no-repeat;">
+        
+        <!-- Navigation Bar -->
+        <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; position: relative; z-index: 10;">
+            <!-- Netflix Logo -->
+            <div style="cursor: pointer;">
+                <svg viewBox="0 0 111 30" style="width: 150px; height: 40px; fill: #E50914;">
+                    <path d="M105.062 14.28L111 30c-1.75-.25-3.499-.563-5.28-.845l-3.345-8.686-3.437 7.969c-1.687-.282-3.344-.376-5.031-.595l6.031-13.75L94.468 0h5.063l3.062 7.874L105.875 0h5.124l-5.937 14.28zM90.47 0h-4.594v27.25c1.5.094 3.062.156 4.594.343V0zm-8.563 26.937c-4.187-.281-8.375-.53-12.656-.625V0h4.687v21.875c2.688.062 5.375.28 7.969.405v4.657zM64.25 10.657v4.687h-6.406V26H53.22V0h13.125v4.687h-8.5v5.97h6.406zm-18.906-5.97V26.25c-1.563 0-3.156 0-4.688.062V4.687h-4.844V0h14.406v4.687h-4.874zM30.75 15.593c-2.062 0-4.5 0-6.25.095v6.968c2.75-.188 5.5-.406 8.281-.5v4.5l-12.968 1.032V0H32.78v4.687H24.5V11c1.813 0 4.594-.094 6.25-.094v4.688zM4.78 12.968v16.375C3.094 29.531 1.593 29.75 0 30V0h4.469l6.093 17.032V0h4.688v28.062c-1.656.282-3.344.376-5.125.625L4.78 12.968z"></path>
+                </svg>
+            </div>
+            
+            <!-- Language & Sign In -->
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <select style="background: rgba(0,0,0,0.4); color: #fff; border: 1px solid #333; padding: 8px 35px 8px 15px; border-radius: 4px; cursor: pointer; font-size: 14px;">
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                </select>
+                <button onclick="showLogin()" style="background-color: #E50914; color: #fff; border: none; padding: 8px 20px; border-radius: 4px; font-size: 16px; font-weight: 500; cursor: pointer; transition: background-color 0.3s;">Sign In</button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 100px 20px; max-width: 950px; margin: 0 auto;">
+            <h1 style="font-size: 48px; font-weight: 700; margin-bottom: 20px; line-height: 1.2;">Unlimited movies, TV shows, and more</h1>
+            <p style="font-size: 24px; margin-bottom: 10px;">Watch anywhere. Cancel anytime.</p>
+            <p style="font-size: 20px; margin-bottom: 25px;">Ready to watch? Enter your email to create or restart your membership.</p>
+            
+            <!-- Email Signup Form -->
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; max-width: 650px;">
+                <input type="email" placeholder="Email address" style="flex: 1; min-width: 280px; padding: 20px 15px; font-size: 16px; border: 1px solid #333; border-radius: 4px; background: rgba(22,22,22,0.7); color: #fff; outline: none;">
+                <button onclick="showSignup()" style="background-color: #E50914; color: #fff; border: none; padding: 15px 30px; border-radius: 4px; font-size: 24px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: background-color 0.3s;">
+                    Get Started
+                    <span style="font-size: 20px;">›</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="height: 8px; background-color: #232323;"></div>
+
+        <!-- Feature Section 1 -->
+        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px; padding: 20px;">
+                <h2 style="font-size: 48px; margin-bottom: 20px;">Enjoy on your TV</h2>
+                <p style="font-size: 24px; color: #fff;">Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="TV" style="width: 100%; max-width: 500px;">
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="height: 8px; background-color: #232323;"></div>
+
+        <!-- Feature Section 2 -->
+        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap-reverse;">
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="Mobile" style="width: 100%; max-width: 400px;">
+            </div>
+            <div style="flex: 1; min-width: 300px; padding: 20px;">
+                <h2 style="font-size: 48px; margin-bottom: 20px;">Download your shows to watch offline</h2>
+                <p style="font-size: 24px; color: #fff;">Save your favorites easily and always have something to watch.</p>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="height: 8px; background-color: #232323;"></div>
+
+        <!-- Feature Section 3 -->
+        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px; padding: 20px;">
+                <h2 style="font-size: 48px; margin-bottom: 20px;">Watch everywhere</h2>
+                <p style="font-size: 24px; color: #fff;">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/device-pile.png" alt="Devices" style="width: 100%; max-width: 500px;">
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="height: 8px; background-color: #232323;"></div>
+
+        <!-- Feature Section 4 -->
+        <div style="display: flex; align-items: center; justify-content: center; padding: 50px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap-reverse;">
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="https://occ-0-2042-2186.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABdFTpLmANuJpYneLq8L5m7CunMCi8e8Nl4y7xaPVWzG3IeoDoq17egTQAthApKg_4sdRWdwuR8KadWu1frjL3JQImpwq.png?r=fcd" alt="Kids" style="width: 100%; max-width: 400px;">
+            </div>
+            <div style="flex: 1; min-width: 300px; padding: 20px;">
+                <h2 style="font-size: 48px; margin-bottom: 20px;">Create profiles for kids</h2>
+                <p style="font-size: 24px; color: #fff;">Send kids on adventures with their favorite characters in a space made just for them—free with your membership.</p>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="height: 8px; background-color: #232323;"></div>
+
+        <!-- FAQ Section -->
+        <div style="padding: 50px 20px; max-width: 900px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 48px; margin-bottom: 30px;">Frequently Asked Questions</h2>
+            
+            <!-- FAQ Items -->
+            <div style="margin-bottom: 8px;">
+                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                    What is Netflix?
+                    <span style="font-size: 40px; font-weight: 300;">+</span>
+                </button>
+                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
+                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 8px;">
+                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                    How much does Netflix cost?
+                    <span style="font-size: 40px; font-weight: 300;">+</span>
+                </button>
+                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
+                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 8px;">
+                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                    Where can I watch?
+                    <span style="font-size: 40px; font-weight: 300;">+</span>
+                </button>
+                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
+                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 8px;">
+                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                    How do I cancel?
+                    <span style="font-size: 40px; font-weight: 300;">+</span>
+                </button>
+                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
+                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 8px;">
+                <button onclick="toggleFaq(this)" style="width: 100%; background-color: #2d2d2d; color: #fff; border: none; padding: 25px; font-size: 24px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                    What can I watch on Netflix?
+                    <span style="font-size: 40px; font-weight: 300;">+</span>
+                </button>
+                <div style="background-color: #2d2d2d; padding: 0 25px; max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;">
+                    <p style="font-size: 24px; margin: 0; padding: 25px 0;">Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+                </div>
+            </div>
+
+            <!-- Email Signup Again -->
+            <div style="text-align: center; margin-top: 50px;">
+                <p style="font-size: 20px; margin-bottom: 25px;">Ready to watch? Enter your email to create or restart your membership.</p>
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+                    <input type="email" placeholder="Email address" style="flex: 1; min-width: 280px; max-width: 400px; padding: 20px 15px; font-size: 16px; border: 1px solid #333; border-radius: 4px; background: rgba(22,22,22,0.7); color: #fff; outline: none;">
+                    <button onclick="showSignup()" style="background-color: #E50914; color: #fff; border: none; padding: 15px 30px; border-radius: 4px; font-size: 24px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 10px;">
+                        Get Started
+                        <span style="font-size: 20px;">›</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div style="height: 8px; background-color: #232323;"></div>
+
+        <!-- Footer -->
+        <footer style="padding: 50px; background-color: rgba(0,0,0,0.75);">
+            <div style="max-width: 1000px; margin: 0 auto; color: #737373;">
+                <p style="margin-bottom: 30px;">Questions? Call <a href="#" style="color: #737373;">1-800-NETFLIX</a></p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-bottom: 30px;">
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">FAQ</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Help Center</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Account</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Media Center</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Investor Relations</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Jobs</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Ways to Watch</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Terms of Use</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Privacy</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Cookie Preferences</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Corporate Information</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Contact Us</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Speed Test</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Legal Notices</a>
+                    <a href="#" style="color: #737373; text-decoration: none; font-size: 14px;">Only on Netflix</a>
+                </div>
+                <select style="background: transparent; color: #737373; border: 1px solid #333; padding: 10px 40px 10px 15px; border-radius: 4px; cursor: pointer; font-size: 14px; margin-bottom: 20px;">
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                </select>
+                <p style="font-size: 14px;">Netflix Clone</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center;">
+        <div style="background: #000; padding: 60px 68px; border-radius: 4px; max-width: 450px; width: 90%; position: relative; background: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,1));">
+            <button onclick="closeModals()" style="position: absolute; top: 20px; right: 25px; background: none; border: none; color: #fff; font-size: 30px; cursor: pointer;">×</button>
+            
+            <h1 style="font-size: 32px; margin-bottom: 28px; color: #fff;">Sign In</h1>
+            
+            <form>
+                <div style="margin-bottom: 16px;">
+                    <input type="email" placeholder="Email or phone number" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
+                </div>
+                <div style="margin-bottom: 16px; position: relative;">
+                    <input type="password" id="login-password" placeholder="Password" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
+                    <button type="button" onclick="togglePassword('login-password')" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #8c8c8c; cursor: pointer; font-size: 14px;">SHOW</button>
+                </div>
+                <button type="submit" style="width: 100%; padding: 16px; font-size: 16px; font-weight: 700; background: #E50914; color: #fff; border: none; border-radius: 4px; cursor: pointer; margin-bottom: 12px;">Sign In</button>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <label style="display: flex; align-items: center; color: #b3b3b3; font-size: 13px; cursor: pointer;">
+                        <input type="checkbox" style="margin-right: 8px; width: 16px; height: 16px;"> Remember me
+                    </label>
+                    <a href="#" style="color: #b3b3b3; text-decoration: none; font-size: 13px;">Need help?</a>
+                </div>
+            </form>
+            
+            <div style="margin-top: 20px;">
+                <button style="display: flex; align-items: center; justify-content: center; width: 100%; padding: 12px; background: rgba(255,255,255,0.1); border: none; border-radius: 4px; color: #fff; font-size: 14px; cursor: pointer; gap: 10px; margin-bottom: 16px;">
+                    <img src="https://www.google.com/favicon.ico" alt="Google" style="width: 20px; height: 20px;">
+                    Sign in with Google
+                </button>
+            </div>
+            
+            <p style="color: #737373; margin-top: 20px; font-size: 16px;">
+                New to Netflix? <a href="#" onclick="switchToSignup()" style="color: #fff; text-decoration: none;">Sign up now</a>.
+            </p>
+            
+            <p style="color: #8c8c8c; font-size: 13px; margin-top: 16px;">
+                This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#" style="color: #0071eb;">Learn more.</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signup-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center; overflow-y: auto;">
+        <div style="background: #000; padding: 60px 68px; border-radius: 4px; max-width: 450px; width: 90%; position: relative; margin: 20px; background: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,1));">
+            <button onclick="closeModals()" style="position: absolute; top: 20px; right: 25px; background: none; border: none; color: #fff; font-size: 30px; cursor: pointer;">×</button>
+            
+            <p style="color: #333; font-size: 13px; text-transform: uppercase; margin-bottom: 5px; color: #fff;">STEP <span style="font-weight: 700;">1</span> OF <span style="font-weight: 700;">3</span></p>
+            <h1 style="font-size: 32px; margin-bottom: 16px; color: #fff;">Create a password to start your membership</h1>
+            <p style="font-size: 18px; color: #fff; margin-bottom: 20px;">Just a few more steps and you're done! We hate paperwork, too.</p>
+            
+            <form>
+                <div style="margin-bottom: 16px;">
+                    <input type="email" placeholder="Email" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
+                </div>
+                <div style="margin-bottom: 16px; position: relative;">
+                    <input type="password" id="signup-password" placeholder="Add a password" style="width: 100%; padding: 16px; font-size: 16px; border: none; border-radius: 4px; background: #333; color: #fff; outline: none; box-sizing: border-box;">
+                    <button type="button" onclick="togglePassword('signup-password')" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #8c8c8c; cursor: pointer; font-size: 14px;">SHOW</button>
+                </div>
+                
+                <div style="margin-bottom: 16px;">
+                    <label style="display: flex; align-items: flex-start; color: #fff; font-size: 16px; cursor: pointer; gap: 10px;">
+                        <input type="checkbox" style="margin-top: 5px; width: 20px; height: 20px; flex-shrink: 0;">
+                        <span>Please do not email me Netflix special offers.</span>
+                    </label>
+                </div>
+                
+                <button type="submit" style="width: 100%; padding: 20px; font-size: 24px; font-weight: 500; background: #E50914; color: #fff; border: none; border-radius: 4px; cursor: pointer;">Next</button>
+            </form>
+            
+            <p style="color: #737373; margin-top: 20px; font-size: 16px;">
+                Already have an account? <a href="#" onclick="switchToLogin()" style="color: #fff; text-decoration: none;">Sign in</a>.
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        function showLogin() {
+            document.getElementById('login-modal').style.display = 'flex';
+            document.getElementById('signup-modal').style.display = 'none';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function showSignup() {
+            document.getElementById('signup-modal').style.display = 'flex';
+            document.getElementById('login-modal').style.display = 'none';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModals() {
+            document.getElementById('login-modal').style.display = 'none';
+            document.getElementById('signup-modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function switchToSignup() {
+            document.getElementById('login-modal').style.display = 'none';
+            document.getElementById('signup-modal').style.display = 'flex';
+        }
+
+        function switchToLogin() {
+            document.getElementById('signup-modal').style.display = 'none';
+            document.getElementById('login-modal').style.display = 'flex';
+        }
+
+        function togglePassword(inputId) {
+            var input = document.getElementById(inputId);
+            var button = input.nextElementSibling;
+            if (input.type === 'password') {
+                input.type = 'text';
+                button.textContent = 'HIDE';
+            } else {
+                input.type = 'password';
+                button.textContent = 'SHOW';
+            }
+        }
+
+        function toggleFaq(button) {
+            var content = button.nextElementSibling;
+            var icon = button.querySelector('span');
+            
+            if (content.style.maxHeight === '0px' || content.style.maxHeight === '') {
+                content.style.maxHeight = '300px';
+                content.style.padding = '25px';
+                icon.textContent = '×';
+            } else {
+                content.style.maxHeight = '0px';
+                content.style.padding = '0 25px';
+                icon.textContent = '+';
+            }
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('login-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModals();
+            }
+        });
+
+        document.getElementById('signup-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModals();
+            }
+        });
+    </script>
+
+</body>
+</html>
